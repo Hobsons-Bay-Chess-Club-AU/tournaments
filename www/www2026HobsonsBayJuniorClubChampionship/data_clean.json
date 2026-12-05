@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-24T11:28:50.301Z",
+  "generatedAt": "2026-12-05T09:41:13.550Z",
   "tournament": {
     "id": "2026-hobsons-bay-junior-club-championship",
     "name": "2026 Hobsons Bay Junior Club Championship",
@@ -609,7 +609,7 @@
               "N": "1",
               "White": "Huang,Michael",
               "NW": "8",
-              "result": "...",
+              "result": "0 - 1",
               "NB": "7",
               "Black": "Ahmad,Ihtiram"
             },
@@ -617,7 +617,7 @@
               "N": "2",
               "White": "Ramanathan,Ashwin",
               "NW": "1",
-              "result": "...",
+              "result": "1 - 0",
               "NB": "6",
               "Black": "Annadasu,Shreyansh"
             },
@@ -625,7 +625,7 @@
               "N": "3",
               "White": "Batyrbekov,Kaisar",
               "NW": "2",
-              "result": "...",
+              "result": "1 - 0",
               "NB": "5",
               "Black": "Jyothi Nikhil,Neev"
             },
@@ -633,7 +633,7 @@
               "N": "4",
               "White": "Batyrbekov,Aidan",
               "NW": "3",
-              "result": "...",
+              "result": "1F-0F",
               "NB": "4",
               "Black": "Ashok,Arjun"
             }
@@ -1337,7 +1337,7 @@
               "Fed": "VIC",
               "White Player": "8",
               "Pts": "2",
-              "Result": "...",
+              "Result": "0 - 1",
               "Pts_1": "3.5",
               "Black Player": "7",
               "Fed_1": "OS"
@@ -1347,7 +1347,7 @@
               "Fed": "VIC",
               "White Player": "1",
               "Pts": "4",
-              "Result": "...",
+              "Result": "1 - 0",
               "Pts_1": "2.5",
               "Black Player": "6",
               "Fed_1": "VIC"
@@ -1357,7 +1357,7 @@
               "Fed": "VIC",
               "White Player": "2",
               "Pts": "4.5",
-              "Result": "...",
+              "Result": "1 - 0",
               "Pts_1": "2",
               "Black Player": "5",
               "Fed_1": "VIC"
@@ -1367,7 +1367,7 @@
               "Fed": "VIC",
               "White Player": "3",
               "Pts": "2.5",
-              "Result": "...",
+              "Result": "1F-0F",
               "Pts_1": "3",
               "Black Player": "4",
               "Fed_1": "VIC"
@@ -1436,7 +1436,7 @@
               "OPPONENT": "Ahmad,Ihtiram",
               "Rtg": "1092",
               "res": "0.5",
-              "Pts": "3.5"
+              "Pts": "4.5"
             },
             {
               "R": "3",
@@ -1446,7 +1446,7 @@
               "OPPONENT": "Batyrbekov,Aidan",
               "Rtg": "1308",
               "res": "0.5",
-              "Pts": "2.5"
+              "Pts": "3.5"
             },
             {
               "R": "4",
@@ -1456,7 +1456,7 @@
               "OPPONENT": "Batyrbekov,Kaisar",
               "Rtg": "1349",
               "res": "0.5",
-              "Pts": "4.5"
+              "Pts": "5.5"
             },
             {
               "R": "5",
@@ -1480,13 +1480,13 @@
             },
             {
               "R": "7",
-              "C": "--",
-              "N": "0",
+              "C": "W",
+              "N": "6",
               "Cat": "",
-              "OPPONENT": "not played",
-              "Rtg": "-",
-              "res": "0.0",
-              "Pts": "0.0"
+              "OPPONENT": "Annadasu,Shreyansh",
+              "Rtg": "1096",
+              "res": "1.0",
+              "Pts": "2.5"
             }
           ],
           "caption": {
@@ -1546,7 +1546,7 @@
               "OPPONENT": "Ahmad,Ihtiram",
               "Rtg": "1092",
               "res": "0.0",
-              "Pts": "3.5"
+              "Pts": "4.5"
             },
             {
               "R": "2",
@@ -1576,7 +1576,7 @@
               "OPPONENT": "Ramanathan,Ashwin",
               "Rtg": "1470",
               "res": "0.5",
-              "Pts": "4.0"
+              "Pts": "5.0"
             },
             {
               "R": "5",
@@ -1596,17 +1596,17 @@
               "OPPONENT": "Batyrbekov,Aidan",
               "Rtg": "1308",
               "res": "1.0",
-              "Pts": "2.5"
+              "Pts": "3.5"
             },
             {
               "R": "7",
-              "C": "--",
-              "N": "0",
+              "C": "W",
+              "N": "5",
               "Cat": "",
-              "OPPONENT": "not played",
-              "Rtg": "-",
-              "res": "0.0",
-              "Pts": "0.0"
+              "OPPONENT": "Jyothi Nikhil,Neev",
+              "Rtg": "1112",
+              "res": "1.0",
+              "Pts": "2.0"
             }
           ],
           "caption": {
@@ -1686,7 +1686,7 @@
               "OPPONENT": "Ramanathan,Ashwin",
               "Rtg": "1470",
               "res": "0.5",
-              "Pts": "4.0"
+              "Pts": "5.0"
             },
             {
               "R": "4",
@@ -1696,7 +1696,7 @@
               "OPPONENT": "Ahmad,Ihtiram",
               "Rtg": "1092",
               "res": "0.5",
-              "Pts": "3.5"
+              "Pts": "4.5"
             },
             {
               "R": "5",
@@ -1716,16 +1716,16 @@
               "OPPONENT": "Batyrbekov,Kaisar",
               "Rtg": "1349",
               "res": "0.0",
-              "Pts": "4.5"
+              "Pts": "5.5"
             },
             {
               "R": "7",
               "C": "--",
-              "N": "0",
+              "N": "4",
               "Cat": "",
               "OPPONENT": "not played",
               "Rtg": "-",
-              "res": "0.0",
+              "res": "1.0",
               "Pts": "0.0"
             }
           ],
@@ -1806,7 +1806,7 @@
               "OPPONENT": "Ahmad,Ihtiram",
               "Rtg": "1092",
               "res": "0.5",
-              "Pts": "3.5"
+              "Pts": "4.5"
             },
             {
               "R": "4",
@@ -1826,7 +1826,7 @@
               "OPPONENT": "Batyrbekov,Kaisar",
               "Rtg": "1349",
               "res": "0.0",
-              "Pts": "4.5"
+              "Pts": "5.5"
             },
             {
               "R": "6",
@@ -1836,12 +1836,12 @@
               "OPPONENT": "Ramanathan,Ashwin",
               "Rtg": "1470",
               "res": "0.5",
-              "Pts": "4.0"
+              "Pts": "5.0"
             },
             {
               "R": "7",
               "C": "--",
-              "N": "0",
+              "N": "3",
               "Cat": "",
               "OPPONENT": "not played",
               "Rtg": "-",
@@ -1916,7 +1916,7 @@
               "OPPONENT": "Batyrbekov,Aidan",
               "Rtg": "1308",
               "res": "0.5",
-              "Pts": "2.5"
+              "Pts": "3.5"
             },
             {
               "R": "3",
@@ -1946,7 +1946,7 @@
               "OPPONENT": "Ramanathan,Ashwin",
               "Rtg": "1470",
               "res": "0.0",
-              "Pts": "4.0"
+              "Pts": "5.0"
             },
             {
               "R": "6",
@@ -1956,17 +1956,17 @@
               "OPPONENT": "Ahmad,Ihtiram",
               "Rtg": "1092",
               "res": "0.5",
-              "Pts": "3.5"
+              "Pts": "4.5"
             },
             {
               "R": "7",
-              "C": "--",
-              "N": "0",
+              "C": "B",
+              "N": "2",
               "Cat": "",
-              "OPPONENT": "not played",
-              "Rtg": "-",
+              "OPPONENT": "Batyrbekov,Kaisar",
+              "Rtg": "1349",
               "res": "0.0",
-              "Pts": "0.0"
+              "Pts": "5.5"
             }
           ],
           "caption": {
@@ -2026,7 +2026,7 @@
               "OPPONENT": "Batyrbekov,Aidan",
               "Rtg": "1308",
               "res": "0.5",
-              "Pts": "2.5"
+              "Pts": "3.5"
             },
             {
               "R": "2",
@@ -2036,7 +2036,7 @@
               "OPPONENT": "Batyrbekov,Kaisar",
               "Rtg": "1349",
               "res": "0.0",
-              "Pts": "4.5"
+              "Pts": "5.5"
             },
             {
               "R": "3",
@@ -2066,7 +2066,7 @@
               "OPPONENT": "Ahmad,Ihtiram",
               "Rtg": "1092",
               "res": "0.5",
-              "Pts": "3.5"
+              "Pts": "4.5"
             },
             {
               "R": "6",
@@ -2080,13 +2080,13 @@
             },
             {
               "R": "7",
-              "C": "--",
-              "N": "0",
+              "C": "B",
+              "N": "1",
               "Cat": "",
-              "OPPONENT": "not played",
-              "Rtg": "-",
+              "OPPONENT": "Ramanathan,Ashwin",
+              "Rtg": "1470",
               "res": "0.0",
-              "Pts": "0.0"
+              "Pts": "5.0"
             }
           ],
           "caption": {
@@ -2146,7 +2146,7 @@
               "OPPONENT": "Batyrbekov,Kaisar",
               "Rtg": "1349",
               "res": "1.0",
-              "Pts": "4.5"
+              "Pts": "5.5"
             },
             {
               "R": "2",
@@ -2156,7 +2156,7 @@
               "OPPONENT": "Ramanathan,Ashwin",
               "Rtg": "1470",
               "res": "0.5",
-              "Pts": "4.0"
+              "Pts": "5.0"
             },
             {
               "R": "3",
@@ -2176,7 +2176,7 @@
               "OPPONENT": "Batyrbekov,Aidan",
               "Rtg": "1308",
               "res": "0.5",
-              "Pts": "2.5"
+              "Pts": "3.5"
             },
             {
               "R": "5",
@@ -2200,13 +2200,13 @@
             },
             {
               "R": "7",
-              "C": "--",
-              "N": "0",
+              "C": "B",
+              "N": "8",
               "Cat": "",
-              "OPPONENT": "not played",
-              "Rtg": "-",
-              "res": "0.0",
-              "Pts": "0.0"
+              "OPPONENT": "Huang,Michael",
+              "Rtg": "1062",
+              "res": "1.0",
+              "Pts": "2.0"
             }
           ],
           "caption": {
@@ -2266,7 +2266,7 @@
               "OPPONENT": "Ramanathan,Ashwin",
               "Rtg": "1470",
               "res": "0.0",
-              "Pts": "4.0"
+              "Pts": "5.0"
             },
             {
               "R": "2",
@@ -2286,7 +2286,7 @@
               "OPPONENT": "Batyrbekov,Kaisar",
               "Rtg": "1349",
               "res": "0.0",
-              "Pts": "4.5"
+              "Pts": "5.5"
             },
             {
               "R": "4",
@@ -2306,7 +2306,7 @@
               "OPPONENT": "Batyrbekov,Aidan",
               "Rtg": "1308",
               "res": "0.5",
-              "Pts": "2.5"
+              "Pts": "3.5"
             },
             {
               "R": "6",
@@ -2320,13 +2320,13 @@
             },
             {
               "R": "7",
-              "C": "--",
-              "N": "0",
+              "C": "W",
+              "N": "7",
               "Cat": "",
-              "OPPONENT": "not played",
-              "Rtg": "-",
+              "OPPONENT": "Ahmad,Ihtiram",
+              "Rtg": "1092",
               "res": "0.0",
-              "Pts": "0.0"
+              "Pts": "4.5"
             }
           ],
           "caption": {
@@ -2412,12 +2412,12 @@
                 "title": ""
               },
               "col5": "1349",
-              "col6": "1386",
+              "col6": "1412",
               "Fed": "VIC",
-              "Pts": "4.5",
+              "Pts": "5.5",
               "DE": "0",
-              "SB": "12.00",
-              "WIN": "4",
+              "SB": "15.50",
+              "WIN": "5",
               "BWG": "2"
             },
             {
@@ -2432,12 +2432,12 @@
                 "title": ""
               },
               "col5": "1470",
-              "col6": "1301",
+              "col6": "1322",
               "Fed": "VIC",
-              "Pts": "4.0",
+              "Pts": "5.0",
               "DE": "0",
-              "SB": "10.75",
-              "WIN": "2",
+              "SB": "14.75",
+              "WIN": "3",
               "BWG": "1"
             },
             {
@@ -2452,36 +2452,16 @@
                 "title": ""
               },
               "col5": "1092",
-              "col6": "1302",
+              "col6": "1320",
               "Fed": "OS",
-              "Pts": "3.5",
+              "Pts": "4.5",
               "DE": "0",
-              "SB": "11.50",
-              "WIN": "1",
-              "BWG": "1"
+              "SB": "15.50",
+              "WIN": "2",
+              "BWG": "2"
             },
             {
               "Pos": "4",
-              "N": "4",
-              "T": "",
-              "Player": {
-                "id": "",
-                "playerName": "Ashok,Arjun",
-                "gender": "notitle",
-                "href": "playercard.html#4",
-                "title": ""
-              },
-              "col5": "1132",
-              "col6": "1197",
-              "Fed": "VIC",
-              "Pts": "3.0",
-              "DE": "0",
-              "SB": "8.00",
-              "WIN": "1",
-              "BWG": "0"
-            },
-            {
-              "Pos": "5",
               "N": "3",
               "T": "",
               "Player": {
@@ -2492,12 +2472,32 @@
                 "title": ""
               },
               "col5": "1308",
-              "col6": "1140",
+              "col6": "1086",
               "Fed": "VIC",
-              "Pts": "2.5",
+              "Pts": "3.5",
               "DE": "0",
-              "SB": "7.00",
-              "WIN": "0",
+              "SB": "11.00",
+              "WIN": "1",
+              "BWG": "0"
+            },
+            {
+              "Pos": "5",
+              "N": "4",
+              "T": "",
+              "Player": {
+                "id": "",
+                "playerName": "Ashok,Arjun",
+                "gender": "notitle",
+                "href": "playercard.html#4",
+                "title": ""
+              },
+              "col5": "1132",
+              "col6": "1163",
+              "Fed": "VIC",
+              "Pts": "3.0",
+              "DE": "0",
+              "SB": "9.00",
+              "WIN": "1",
               "BWG": "0"
             },
             {
@@ -2512,11 +2512,11 @@
                 "title": ""
               },
               "col5": "1096",
-              "col6": "1119",
+              "col6": "1116",
               "Fed": "VIC",
               "Pts": "2.5",
               "DE": "0",
-              "SB": "6.50",
+              "SB": "7.50",
               "WIN": "0",
               "BWG": "0"
             },
@@ -2532,11 +2532,11 @@
                 "title": ""
               },
               "col5": "1062",
-              "col6": "1120",
+              "col6": "1065",
               "Fed": "VIC",
               "Pts": "2.0",
               "DE": "1",
-              "SB": "4.50",
+              "SB": "5.00",
               "WIN": "1",
               "BWG": "0"
             },
@@ -2552,11 +2552,11 @@
                 "title": ""
               },
               "col5": "1112",
-              "col6": "1068",
+              "col6": "1058",
               "Fed": "VIC",
               "Pts": "2.0",
               "DE": "2",
-              "SB": "5.75",
+              "SB": "6.75",
               "WIN": "0",
               "BWG": "0"
             }
@@ -3433,7 +3433,7 @@
                 "title": ""
               },
               "NW": "8",
-              "Result": "...",
+              "Result": "0 - 1",
               "NB": "7",
               "Black Player": {
                 "id": "",
@@ -3455,7 +3455,7 @@
                 "title": ""
               },
               "NW": "1",
-              "Result": "...",
+              "Result": "1 - 0",
               "NB": "6",
               "Black Player": {
                 "id": "",
@@ -3477,7 +3477,7 @@
                 "title": ""
               },
               "NW": "2",
-              "Result": "...",
+              "Result": "1 - 0",
               "NB": "5",
               "Black Player": {
                 "id": "",
@@ -3499,7 +3499,7 @@
                 "title": ""
               },
               "NW": "3",
-              "Result": "...",
+              "Result": "1F-0F",
               "NB": "4",
               "Black Player": {
                 "id": "",
@@ -3587,13 +3587,13 @@
               "5": "1",
               "6": "1",
               "7": "1",
-              "8": ".",
+              "8": "1",
               "Pos": "1",
               "#": "1",
               "NAME": "Ramanathan,Ashwin",
               "Rtg": "1470",
               "Fed": "VIC",
-              "Pts": "4.0"
+              "Pts": "5.0"
             },
             {
               "1": "½",
@@ -3601,7 +3601,7 @@
               "3": "½",
               "4": "½",
               "5": "½",
-              "6": ".",
+              "6": "1",
               "7": "1",
               "8": "1",
               "Pos": "2",
@@ -3609,7 +3609,7 @@
               "NAME": "Batyrbekov,Kaisar",
               "Rtg": "1349",
               "Fed": "VIC",
-              "Pts": "4.5"
+              "Pts": "5.5"
             },
             {
               "1": "1",
@@ -3618,23 +3618,23 @@
               "4": "½",
               "5": "½",
               "6": "½",
-              "7": ".",
+              "7": "1",
               "8": "½",
               "Pos": "3",
               "#": "3",
               "NAME": "Batyrbekov,Aidan",
               "Rtg": "1308",
               "Fed": "VIC",
-              "Pts": "2.5"
+              "Pts": "3.5"
             },
             {
               "1": "0",
               "2": "½",
               "3": "½",
               "4": "×",
-              "5": ".",
+              "5": "+",
               "6": "½",
-              "7": "1",
+              "7": "½",
               "8": "½",
               "Pos": "4",
               "#": "4",
@@ -3647,10 +3647,10 @@
               "1": "0",
               "2": "½",
               "3": "½",
-              "4": ".",
+              "4": "-",
               "5": "×",
               "6": "½",
-              "7": "½",
+              "7": "1",
               "8": "½",
               "Pos": "5",
               "#": "5",
@@ -3661,7 +3661,7 @@
             },
             {
               "1": "0",
-              "2": ".",
+              "2": "0",
               "3": "½",
               "4": "½",
               "5": "½",
@@ -3678,9 +3678,9 @@
             {
               "1": "0",
               "2": "0",
-              "3": ".",
-              "4": "0",
-              "5": "½",
+              "3": "0",
+              "4": "½",
+              "5": "0",
               "6": "½",
               "7": "×",
               "8": "1",
@@ -3689,10 +3689,10 @@
               "NAME": "Ahmad,Ihtiram",
               "Rtg": "1092",
               "Fed": "OS",
-              "Pts": "3.5"
+              "Pts": "4.5"
             },
             {
-              "1": ".",
+              "1": "0",
               "2": "0",
               "3": "½",
               "4": "½",
@@ -3777,10 +3777,10 @@
               "FRtg": "1753",
               "NRtg": "1349",
               "Fed": "VIC",
-              "Pts": "4.5",
+              "Pts": "5.5",
               "DE": "0",
-              "SB": "12.00",
-              "WIN": "4",
+              "SB": "15.50",
+              "WIN": "5",
               "BWG": "2"
             },
             {
@@ -3796,10 +3796,10 @@
               "FRtg": "1780",
               "NRtg": "1470",
               "Fed": "VIC",
-              "Pts": "4.0",
+              "Pts": "5.0",
               "DE": "0",
-              "SB": "10.75",
-              "WIN": "2",
+              "SB": "14.75",
+              "WIN": "3",
               "BWG": "1"
             },
             {
@@ -3815,14 +3815,33 @@
               "FRtg": "1622",
               "NRtg": "1092",
               "Fed": "OS",
-              "Pts": "3.5",
+              "Pts": "4.5",
               "DE": "0",
-              "SB": "11.50",
-              "WIN": "1",
-              "BWG": "1"
+              "SB": "15.50",
+              "WIN": "2",
+              "BWG": "2"
             },
             {
               "Pos": "4",
+              "N": "3",
+              "Player": {
+                "id": "",
+                "playerName": "Batyrbekov,Aidan",
+                "gender": "notitle",
+                "href": "playercard.php#3",
+                "title": ""
+              },
+              "FRtg": "1596",
+              "NRtg": "1308",
+              "Fed": "VIC",
+              "Pts": "3.5",
+              "DE": "0",
+              "SB": "11.00",
+              "WIN": "1",
+              "BWG": "0"
+            },
+            {
+              "Pos": "5",
               "N": "4",
               "Player": {
                 "id": "",
@@ -3836,27 +3855,8 @@
               "Fed": "VIC",
               "Pts": "3.0",
               "DE": "0",
-              "SB": "8.00",
+              "SB": "9.00",
               "WIN": "1",
-              "BWG": "0"
-            },
-            {
-              "Pos": "5",
-              "N": "3",
-              "Player": {
-                "id": "",
-                "playerName": "Batyrbekov,Aidan",
-                "gender": "notitle",
-                "href": "playercard.php#3",
-                "title": ""
-              },
-              "FRtg": "1596",
-              "NRtg": "1308",
-              "Fed": "VIC",
-              "Pts": "2.5",
-              "DE": "0",
-              "SB": "7.00",
-              "WIN": "0",
               "BWG": "0"
             },
             {
@@ -3874,7 +3874,7 @@
               "Fed": "VIC",
               "Pts": "2.5",
               "DE": "0",
-              "SB": "6.50",
+              "SB": "7.50",
               "WIN": "0",
               "BWG": "0"
             },
@@ -3893,7 +3893,7 @@
               "Fed": "VIC",
               "Pts": "2.0",
               "DE": "1",
-              "SB": "4.50",
+              "SB": "5.00",
               "WIN": "1",
               "BWG": "0"
             },
@@ -3912,7 +3912,7 @@
               "Fed": "VIC",
               "Pts": "2.0",
               "DE": "2",
-              "SB": "5.75",
+              "SB": "6.75",
               "WIN": "0",
               "BWG": "0"
             }
@@ -4119,5 +4119,5 @@
       "children": []
     }
   ],
-  "md5Hash": "bc7357250100a92d0c9a701f5ba9f5fb"
+  "md5Hash": "21f73117712f5055d53ee45ec7e290ec"
 }
